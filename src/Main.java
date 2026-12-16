@@ -6,11 +6,11 @@ public class Main {
         System.out.println("Invalid input microbe: " + invalidMicrobe);
         dish.add(invalidMicrobe);
 
-        Microbe m1 = new Microbe("Aruzhan", "E.coli", 75, 1.0);
-        Microbe m2 = new Microbe("Spark", "E.coli", 85, 1.5);
-        Microbe m3 = new Microbe("Titan", "B.subtilis", 60, 3.0);
-        Microbe m4 = new Microbe("Tiny", "B.subtilis", 50, 0.5);
-        Microbe m5 = new Microbe("Nova", "E.coli", 40, 2.0);
+        Microbe m1 = new Microbe("Malik", "E.coli", 75, 1.0);
+        Microbe m2 = new Microbe("Bekarys", "E.coli", 85, 1.5);
+        Microbe m3 = new Microbe("Bekzat", "B.subtilis", 60, 3.0);
+        Microbe m4 = new Microbe("Ernur", "B.subtilis", 50, 0.5);
+        Microbe m5 = new Microbe("Azat", "E.coli", 40, 2.0);
 
         dish.add(m1);
         dish.add(m2);
